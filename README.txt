@@ -1,3 +1,5 @@
+Multi-page Power BI dashboard that shows Sales, performance, product and customer insights of a demo datasets forming Star Schema Data model
+
 POWER BI RETAIL SALES DATASET
 
 Files:
