@@ -1,0 +1,201 @@
+CustomerID,CustomerName,Segment,City,State,Region,Country
+C0001,Ira Joshi,Consumer,Ahmedabad,Gujarat,West,India
+C0002,Rohan Mehta,Consumer,Delhi,Delhi,North,India
+C0003,Vikram Rao,Consumer,Kolkata,West Bengal,East,India
+C0004,Arjun Kumar,Consumer,Delhi,Delhi,North,India
+C0005,Priya Pillai,Consumer,Delhi,Delhi,North,India
+C0006,Aarav Singh,Consumer,Bhubaneswar,Odisha,East,India
+C0007,Sanjay Menon,Consumer,Bhubaneswar,Odisha,East,India
+C0008,Aditi Verma,Consumer,Lucknow,Uttar Pradesh,North,India
+C0009,Priya Gupta,Small Business,Hyderabad,Telangana,South,India
+C0010,Arjun Nair,Consumer,Jaipur,Rajasthan,North,India
+C0011,Aditya Gupta,Consumer,Mumbai,Maharashtra,West,India
+C0012,Nisha Iyer,Consumer,Jaipur,Rajasthan,North,India
+C0013,Ananya Patel,Consumer,Lucknow,Uttar Pradesh,North,India
+C0014,Rohan Singh,Consumer,Bhubaneswar,Odisha,East,India
+C0015,Nisha Sharma,Consumer,Hyderabad,Telangana,South,India
+C0016,Diya Iyer,Consumer,Delhi,Delhi,North,India
+C0017,Sana Patel,Consumer,Pune,Maharashtra,West,India
+C0018,Priya Iyer,Consumer,Bengaluru,Karnataka,South,India
+C0019,Nisha Verma,Small Business,Kochi,Kerala,South,India
+C0020,Nisha Gupta,Consumer,Delhi,Delhi,North,India
+C0021,Aditi Joshi,Consumer,Delhi,Delhi,North,India
+C0022,Rahul Das,Consumer,Mumbai,Maharashtra,West,India
+C0023,Rohan Das,Corporate,Chennai,Tamil Nadu,South,India
+C0024,Meera Rao,Consumer,Bhubaneswar,Odisha,East,India
+C0025,Sanjay Rao,Corporate,Hyderabad,Telangana,South,India
+C0026,Ishaan Mehta,Consumer,Chennai,Tamil Nadu,South,India
+C0027,Rohan Das,Corporate,Jaipur,Rajasthan,North,India
+C0028,Aarav Gupta,Consumer,Bengaluru,Karnataka,South,India
+C0029,Ishaan Reddy,Consumer,Delhi,Delhi,North,India
+C0030,Arjun Sharma,Consumer,Pune,Maharashtra,West,India
+C0031,Aarav Nair,Consumer,Hyderabad,Telangana,South,India
+C0032,Aditya Verma,Consumer,Ahmedabad,Gujarat,West,India
+C0033,Rahul Reddy,Consumer,Lucknow,Uttar Pradesh,North,India
+C0034,Sanjay Patel,Consumer,Ahmedabad,Gujarat,West,India
+C0035,Ishaan Gupta,Consumer,Kochi,Kerala,South,India
+C0036,Diya Joshi,Consumer,Kolkata,West Bengal,East,India
+C0037,Varun Kumar,Small Business,Kolkata,West Bengal,East,India
+C0038,Rahul Pillai,Corporate,Lucknow,Uttar Pradesh,North,India
+C0039,Priya Singh,Consumer,Pune,Maharashtra,West,India
+C0040,Rohan Pillai,Consumer,Kolkata,West Bengal,East,India
+C0041,Ira Joshi,Small Business,Jaipur,Rajasthan,North,India
+C0042,Kavya Rao,Consumer,Ahmedabad,Gujarat,West,India
+C0043,Aarav Reddy,Consumer,Mumbai,Maharashtra,West,India
+C0044,Karthik Menon,Consumer,Delhi,Delhi,North,India
+C0045,Aditya Patel,Consumer,Delhi,Delhi,North,India
+C0046,Ira Singh,Consumer,Chennai,Tamil Nadu,South,India
+C0047,Arjun Sharma,Consumer,Bengaluru,Karnataka,South,India
+C0048,Sanjay Menon,Consumer,Delhi,Delhi,North,India
+C0049,Ishaan Sharma,Corporate,Bengaluru,Karnataka,South,India
+C0050,Priya Mehta,Small Business,Bengaluru,Karnataka,South,India
+C0051,Diya Gupta,Corporate,Ahmedabad,Gujarat,West,India
+C0052,Sanjay Verma,Corporate,Kolkata,West Bengal,East,India
+C0053,Ira Iyer,Corporate,Mumbai,Maharashtra,West,India
+C0054,Aditi Sharma,Consumer,Kolkata,West Bengal,East,India
+C0055,Kavya Joshi,Small Business,Kolkata,West Bengal,East,India
+C0056,Diya Reddy,Corporate,Bhubaneswar,Odisha,East,India
+C0057,Ira Gupta,Consumer,Hyderabad,Telangana,South,India
+C0058,Meera Gupta,Small Business,Chennai,Tamil Nadu,South,India
+C0059,Vikram Singh,Corporate,Chennai,Tamil Nadu,South,India
+C0060,Sana Reddy,Consumer,Bengaluru,Karnataka,South,India
+C0061,Aditi Das,Consumer,Lucknow,Uttar Pradesh,North,India
+C0062,Ananya Sharma,Consumer,Chennai,Tamil Nadu,South,India
+C0063,Ishaan Nair,Small Business,Bhubaneswar,Odisha,East,India
+C0064,Aditya Das,Consumer,Ahmedabad,Gujarat,West,India
+C0065,Ira Rao,Consumer,Hyderabad,Telangana,South,India
+C0066,Ira Menon,Small Business,Chennai,Tamil Nadu,South,India
+C0067,Kavya Rao,Consumer,Kochi,Kerala,South,India
+C0068,Aditi Pillai,Small Business,Hyderabad,Telangana,South,India
+C0069,Neha Pillai,Consumer,Jaipur,Rajasthan,North,India
+C0070,Arjun Joshi,Consumer,Pune,Maharashtra,West,India
+C0071,Diya Sharma,Consumer,Chennai,Tamil Nadu,South,India
+C0072,Meera Gupta,Corporate,Kochi,Kerala,South,India
+C0073,Aditi Singh,Consumer,Chennai,Tamil Nadu,South,India
+C0074,Nisha Pillai,Small Business,Pune,Maharashtra,West,India
+C0075,Meera Menon,Consumer,Hyderabad,Telangana,South,India
+C0076,Aarav Singh,Corporate,Mumbai,Maharashtra,West,India
+C0077,Ishaan Singh,Corporate,Chennai,Tamil Nadu,South,India
+C0078,Diya Reddy,Corporate,Hyderabad,Telangana,South,India
+C0079,Priya Singh,Consumer,Chennai,Tamil Nadu,South,India
+C0080,Kavya Reddy,Corporate,Mumbai,Maharashtra,West,India
+C0081,Sanjay Pillai,Small Business,Mumbai,Maharashtra,West,India
+C0082,Aarav Patel,Consumer,Hyderabad,Telangana,South,India
+C0083,Aarav Reddy,Consumer,Mumbai,Maharashtra,West,India
+C0084,Sana Verma,Corporate,Jaipur,Rajasthan,North,India
+C0085,Meera Pillai,Consumer,Hyderabad,Telangana,South,India
+C0086,Ananya Verma,Consumer,Pune,Maharashtra,West,India
+C0087,Sanjay Rao,Corporate,Bengaluru,Karnataka,South,India
+C0088,Aditi Gupta,Consumer,Kolkata,West Bengal,East,India
+C0089,Arjun Iyer,Small Business,Ahmedabad,Gujarat,West,India
+C0090,Rohan Das,Corporate,Bhubaneswar,Odisha,East,India
+C0091,Aarav Rao,Corporate,Kochi,Kerala,South,India
+C0092,Varun Gupta,Consumer,Bhubaneswar,Odisha,East,India
+C0093,Ananya Gupta,Corporate,Bengaluru,Karnataka,South,India
+C0094,Sanjay Patel,Consumer,Hyderabad,Telangana,South,India
+C0095,Vikram Singh,Consumer,Pune,Maharashtra,West,India
+C0096,Priya Singh,Corporate,Delhi,Delhi,North,India
+C0097,Kavya Joshi,Consumer,Kochi,Kerala,South,India
+C0098,Meera Patel,Consumer,Hyderabad,Telangana,South,India
+C0099,Sana Pillai,Consumer,Bengaluru,Karnataka,South,India
+C0100,Varun Singh,Corporate,Delhi,Delhi,North,India
+C0101,Ishaan Mehta,Small Business,Lucknow,Uttar Pradesh,North,India
+C0102,Aditya Singh,Consumer,Ahmedabad,Gujarat,West,India
+C0103,Aarav Verma,Consumer,Lucknow,Uttar Pradesh,North,India
+C0104,Aditi Das,Corporate,Pune,Maharashtra,West,India
+C0105,Aarav Joshi,Corporate,Mumbai,Maharashtra,West,India
+C0106,Arjun Singh,Consumer,Mumbai,Maharashtra,West,India
+C0107,Ishaan Kumar,Consumer,Hyderabad,Telangana,South,India
+C0108,Ishaan Verma,Consumer,Bhubaneswar,Odisha,East,India
+C0109,Ishaan Singh,Consumer,Kochi,Kerala,South,India
+C0110,Aditi Nair,Consumer,Lucknow,Uttar Pradesh,North,India
+C0111,Ishaan Gupta,Consumer,Chennai,Tamil Nadu,South,India
+C0112,Ishaan Patel,Consumer,Pune,Maharashtra,West,India
+C0113,Varun Mehta,Consumer,Lucknow,Uttar Pradesh,North,India
+C0114,Ishaan Joshi,Consumer,Delhi,Delhi,North,India
+C0115,Aditi Gupta,Small Business,Delhi,Delhi,North,India
+C0116,Ira Rao,Corporate,Bhubaneswar,Odisha,East,India
+C0117,Aarav Sharma,Corporate,Hyderabad,Telangana,South,India
+C0118,Ishaan Singh,Consumer,Kolkata,West Bengal,East,India
+C0119,Meera Mehta,Consumer,Chennai,Tamil Nadu,South,India
+C0120,Nisha Iyer,Consumer,Bhubaneswar,Odisha,East,India
+C0121,Arjun Gupta,Consumer,Bengaluru,Karnataka,South,India
+C0122,Sana Mehta,Consumer,Delhi,Delhi,North,India
+C0123,Aditya Gupta,Consumer,Hyderabad,Telangana,South,India
+C0124,Neha Joshi,Small Business,Mumbai,Maharashtra,West,India
+C0125,Diya Das,Corporate,Delhi,Delhi,North,India
+C0126,Diya Mehta,Consumer,Jaipur,Rajasthan,North,India
+C0127,Arjun Sharma,Corporate,Delhi,Delhi,North,India
+C0128,Neha Sharma,Corporate,Kochi,Kerala,South,India
+C0129,Ishaan Singh,Consumer,Delhi,Delhi,North,India
+C0130,Arjun Das,Consumer,Ahmedabad,Gujarat,West,India
+C0131,Ira Das,Consumer,Chennai,Tamil Nadu,South,India
+C0132,Varun Sharma,Consumer,Kolkata,West Bengal,East,India
+C0133,Varun Singh,Consumer,Jaipur,Rajasthan,North,India
+C0134,Nisha Verma,Small Business,Bhubaneswar,Odisha,East,India
+C0135,Karthik Nair,Consumer,Hyderabad,Telangana,South,India
+C0136,Ira Menon,Consumer,Bhubaneswar,Odisha,East,India
+C0137,Aditi Das,Consumer,Mumbai,Maharashtra,West,India
+C0138,Sana Mehta,Consumer,Mumbai,Maharashtra,West,India
+C0139,Ishaan Reddy,Small Business,Lucknow,Uttar Pradesh,North,India
+C0140,Vikram Iyer,Small Business,Kolkata,West Bengal,East,India
+C0141,Sana Mehta,Consumer,Jaipur,Rajasthan,North,India
+C0142,Rohan Pillai,Corporate,Pune,Maharashtra,West,India
+C0143,Aditya Iyer,Small Business,Lucknow,Uttar Pradesh,North,India
+C0144,Ishaan Joshi,Consumer,Bengaluru,Karnataka,South,India
+C0145,Meera Joshi,Consumer,Hyderabad,Telangana,South,India
+C0146,Sanjay Verma,Small Business,Kochi,Kerala,South,India
+C0147,Diya Kumar,Corporate,Kochi,Kerala,South,India
+C0148,Priya Kumar,Corporate,Hyderabad,Telangana,South,India
+C0149,Varun Gupta,Consumer,Lucknow,Uttar Pradesh,North,India
+C0150,Ira Singh,Corporate,Bengaluru,Karnataka,South,India
+C0151,Rohan Sharma,Corporate,Jaipur,Rajasthan,North,India
+C0152,Sanjay Das,Small Business,Bhubaneswar,Odisha,East,India
+C0153,Kavya Mehta,Consumer,Pune,Maharashtra,West,India
+C0154,Aditi Kumar,Small Business,Mumbai,Maharashtra,West,India
+C0155,Ishaan Patel,Consumer,Bhubaneswar,Odisha,East,India
+C0156,Neha Verma,Corporate,Kochi,Kerala,South,India
+C0157,Arjun Gupta,Consumer,Chennai,Tamil Nadu,South,India
+C0158,Sana Rao,Consumer,Bhubaneswar,Odisha,East,India
+C0159,Meera Mehta,Consumer,Delhi,Delhi,North,India
+C0160,Meera Mehta,Consumer,Lucknow,Uttar Pradesh,North,India
+C0161,Ishaan Das,Consumer,Bhubaneswar,Odisha,East,India
+C0162,Sanjay Das,Consumer,Kolkata,West Bengal,East,India
+C0163,Rahul Singh,Consumer,Kochi,Kerala,South,India
+C0164,Kavya Iyer,Consumer,Hyderabad,Telangana,South,India
+C0165,Karthik Das,Consumer,Mumbai,Maharashtra,West,India
+C0166,Neha Menon,Consumer,Delhi,Delhi,North,India
+C0167,Aarav Kumar,Corporate,Ahmedabad,Gujarat,West,India
+C0168,Vikram Nair,Corporate,Chennai,Tamil Nadu,South,India
+C0169,Sanjay Joshi,Consumer,Jaipur,Rajasthan,North,India
+C0170,Arjun Verma,Consumer,Jaipur,Rajasthan,North,India
+C0171,Kavya Singh,Corporate,Ahmedabad,Gujarat,West,India
+C0172,Kavya Reddy,Consumer,Mumbai,Maharashtra,West,India
+C0173,Ishaan Mehta,Corporate,Mumbai,Maharashtra,West,India
+C0174,Nisha Das,Consumer,Chennai,Tamil Nadu,South,India
+C0175,Rahul Joshi,Consumer,Hyderabad,Telangana,South,India
+C0176,Sanjay Rao,Consumer,Chennai,Tamil Nadu,South,India
+C0177,Meera Gupta,Corporate,Bhubaneswar,Odisha,East,India
+C0178,Arjun Menon,Consumer,Bengaluru,Karnataka,South,India
+C0179,Priya Nair,Consumer,Chennai,Tamil Nadu,South,India
+C0180,Sanjay Verma,Consumer,Kolkata,West Bengal,East,India
+C0181,Nisha Iyer,Corporate,Mumbai,Maharashtra,West,India
+C0182,Kavya Singh,Small Business,Ahmedabad,Gujarat,West,India
+C0183,Ananya Iyer,Consumer,Bengaluru,Karnataka,South,India
+C0184,Varun Verma,Corporate,Kolkata,West Bengal,East,India
+C0185,Kavya Sharma,Corporate,Jaipur,Rajasthan,North,India
+C0186,Sana Reddy,Corporate,Bhubaneswar,Odisha,East,India
+C0187,Sana Rao,Corporate,Kochi,Kerala,South,India
+C0188,Ira Rao,Consumer,Chennai,Tamil Nadu,South,India
+C0189,Ananya Joshi,Consumer,Pune,Maharashtra,West,India
+C0190,Aditi Menon,Consumer,Kolkata,West Bengal,East,India
+C0191,Aditi Verma,Consumer,Jaipur,Rajasthan,North,India
+C0192,Diya Rao,Corporate,Delhi,Delhi,North,India
+C0193,Arjun Reddy,Consumer,Jaipur,Rajasthan,North,India
+C0194,Varun Reddy,Corporate,Bengaluru,Karnataka,South,India
+C0195,Sana Joshi,Consumer,Bengaluru,Karnataka,South,India
+C0196,Aarav Nair,Consumer,Pune,Maharashtra,West,India
+C0197,Nisha Iyer,Consumer,Lucknow,Uttar Pradesh,North,India
+C0198,Rahul Menon,Consumer,Lucknow,Uttar Pradesh,North,India
+C0199,Karthik Das,Corporate,Jaipur,Rajasthan,North,India
+C0200,Vikram Verma,Consumer,Delhi,Delhi,North,India
