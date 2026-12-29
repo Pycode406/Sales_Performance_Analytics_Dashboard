@@ -1,5 +1,4 @@
 POWER BI RETAIL SALES DATASET
-=============================
 
 Files:
 - Fact_Sales.csv: 1,000 transaction rows
@@ -15,8 +14,6 @@ Suggested relationships (one-to-many, single direction):
 Suggested model:
 Fact_Sales in the centre, with the three dimension tables around it.
 
-Notes:
+Note:
 - All data is synthetic and created for learning; it does not represent real customers or transactions.
-- Import the four CSV files directly into Power BI.
-- DateKey is an integer in YYYYMMDD format. Use Dim_Date[Date] for date-axis visuals.
-- No cleaning is required for the intended learning exercise.
+
