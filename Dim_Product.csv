@@ -1,0 +1,31 @@
+ProductID,ProductName,Category,Brand,UnitPrice,UnitCost
+P001,Laptop,Electronics,NovaTech,65000,56550.0
+P002,Smartphone,Electronics,UrbanNest,28000,23520.0
+P003,Headphones,Electronics,DailyPro,2500,1800.0
+P004,Smartwatch,Electronics,HomeEase,7000,5460.0
+P005,Monitor,Electronics,StyleLine,12000,9840.0
+P006,Keyboard,Electronics,NovaTech,1800,1260.0
+P007,Mouse,Electronics,UrbanNest,900,612.0
+P008,Tablet,Electronics,DailyPro,22000,18260.0
+P009,Office Chair,Furniture,HomeEase,8500,6375.0
+P010,Study Desk,Furniture,StyleLine,11000,8580.0
+P011,Bookshelf,Furniture,NovaTech,6000,4560.0
+P012,Sofa,Furniture,UrbanNest,32000,25600.0
+P013,Dining Table,Furniture,DailyPro,24000,19440.0
+P014,Bedside Table,Furniture,HomeEase,4500,3285.0
+P015,Wardrobe,Furniture,StyleLine,28000,22960.0
+P016,Notebook Pack,Office Supplies,NovaTech,250,162.5
+P017,Pen Set,Office Supplies,UrbanNest,180,111.6
+P018,Printer Paper,Office Supplies,DailyPro,350,245.0
+P019,Desk Organizer,Office Supplies,HomeEase,650,429.0
+P020,Stapler,Office Supplies,StyleLine,220,140.8
+P021,Mixer Grinder,Home Appliances,NovaTech,3500,2765.0
+P022,Air Fryer,Home Appliances,UrbanNest,6500,5005.0
+P023,Vacuum Cleaner,Home Appliances,DailyPro,9000,7200.0
+P024,Water Purifier,Home Appliances,HomeEase,12500,10250.0
+P025,Electric Kettle,Home Appliances,StyleLine,1400,994.0
+P026,Men's T-Shirt,Clothing,NovaTech,699,475.32
+P027,Women's Kurti,Clothing,UrbanNest,999,659.34
+P028,Jeans,Clothing,DailyPro,1499,1049.3
+P029,Jacket,Clothing,HomeEase,2499,1849.26
+P030,Sports Shoes,Clothing,StyleLine,2999,2249.25
